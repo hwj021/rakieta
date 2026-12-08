@@ -64,6 +64,8 @@ d:[
 "ReTo|50",
 "Kalwi & Remi|50|kalwi i remi",
 "Cheeba|50",
+"liroy|51",
+"Owal Emcedwa|51",
 "Waldemar Kasta|52|kasta",
 "Janusz Walczuk|52",
 "Kaen|52",
