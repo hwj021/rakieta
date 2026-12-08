@@ -1,0 +1,24 @@
+/* RAKIETA ZERO – plik główny bazy danych
+   Każde pytanie ma własny plik: database/question<numer>.js
+   Plik pytania wywołuje registerQuestion(numer,{e:emoji,q:treść,d:[odpowiedzi]}).
+
+   JAK DODAĆ NOWE PYTANIE:
+   1. Skopiuj dowolny plik questionN.js i nazwij go kolejnym numerem (np. question32.js).
+   2. Zmień numer w registerQuestion(...), emoji (e), treść (q) i listę odpowiedzi (d).
+   3. Dodaj ten numer do listy QUESTIONS poniżej.
+   JAK USUNĄĆ PYTANIE: usuń jego numer z listy QUESTIONS (plik może zostać).
+
+   Opcjonalne flagi w pytaniu:
+   excludeBig:true  – pomija odpowiedzi, które są w pytaniu z flagą bigCities
+   bigCities:true   – oznacza pytanie o duże miasta (używane do filtrowania powyżej) */
+
+var QUESTIONS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31];
+
+var CATS=[];
+function registerQuestion(n,c){c.id=n;CATS.push(c)}
+
+/* Ładowanie plików (kolejność zachowana, działa także z file://) */
+(function(){
+var s=document.currentScript,base=(s&&s.src?s.src:"").replace(/[^\/]*$/,""),h='<script src="'+base+'destinations.js"><\/script>';
+QUESTIONS.forEach(function(n){h+='<script src="'+base+'question'+n+'.js"><\/script>'});
+document.write(h)})();
