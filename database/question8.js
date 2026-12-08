@@ -44,6 +44,7 @@ d:[
 "Outer Banks|30",
 "Sherlock|30",
 "The Walking Dead|30",
+"Bogdan Boner Egzorcysta|31|egzorcysta;bogdan boner",
 "1670|34",
 "The Night Agent|34|night agent",
 "Alice in Borderland|35",
