@@ -20,7 +20,6 @@ d:[
 "Minecraft Hunger Games|58|hunger games;minecraft battle royale",
 "Warzone Mobile|58|call of duty warzone mobile",
 "Realm Royale|62",
-"csgo|63",
 "Naraka: Bladepoint|68|naraka",
 "Ring of Elysium|70",
 "Counter-Strike: Danger Zone|72|danger zone;cs go danger zone;counter strike: danger zone",
