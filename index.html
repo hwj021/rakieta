@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- AdSense: jeśli Google poprosi o weryfikację witryny metatagiem, odkomentuj i wpisz swoje ID:
+<meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX"> -->
 <title>RAKIETA ZERO – rzadsze odpowiedzi lecą wyżej</title>
 <meta name="claude:search" content="Pełnoekranowa gra przeglądarkowa w zgadywanie słów, w 5 rundach. Odpowiadasz na pytania „wymień…”, a im rzadsza odpowiedź, tym więcej punktów. Punkty wynoszą rakietę z nocnego miasta przez chmury w kosmos: Księżyc, Marsa, Jowisza, Saturna, Neptuna, sondę Voyager, Obłok Oorta, Proximę Centauri, Mgławicę Oriona, czarną dziurę Sgr A*, galaktykę Andromedy i GN-z11.">
 <style>
@@ -183,6 +185,13 @@ button.g{background:rgba(255,255,255,.1);box-shadow:none;margin-top:8px;font-siz
 @keyframes zlb{30%{transform:translateX(-50%) scale(1.3);filter:brightness(1.8)}}
 @keyframes zss{0%{opacity:0;transform:rotate(25deg)}2%{opacity:1}9%{opacity:0;transform:translate(40vmin,19vmin) rotate(25deg)}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.pl *,.nb,.ss{animation:none!important}}
+/* ===== REKLAMA (AdSense) ===== */
+.adbox{margin:16px -18px 0;text-align:center;opacity:0;transition:opacity .5s}
+.adbox.on{opacity:1}.adbox.no{display:none}
+.adbox small{display:block;font-size:10px;letter-spacing:.14em;color:var(--mut);margin-bottom:6px}
+.adsbygoogle.adsm{display:inline-block;width:320px;height:50px}
+@media(max-width:361px){.adsbygoogle.adsm{width:300px}}
+@media(max-width:339px){.adsbygoogle.adsm{width:234px;height:60px}}
 </style></head>
 <body>
 <div id="stage"><div id="world"></div><div class="lines"></div>
@@ -322,8 +331,17 @@ function lock(m){if(locked)return;locked=true;clearInterval(timer);var c=g.cats[
 var last=g.r==4,d=DEST[di(g.total)],lv=p==0?0:p<15?1:p<40?2:p<70?3:p<90?4:5;app.className="left";
 app.innerHTML='<div class="panel"><div class="big"><span class="'+t[1]+'">'+(m?t[0]:"BRAK PALIWA 💨")+'</span><b id="pn" class="'+t[1]+'">+0</b><div class="mut">'+(m?esc(m.name):"brak odpowiedzi")+'</div></div><div class="mut" style="text-align:center">Pozycja: <b>'+d[0]+' '+d[1]+'</b> · ⭐ '+g.total+'</div><button id="nx" style="margin-top:10px">'+(last?"🏁 Zobacz cel podróży":"Następna runda →")+'</button></div>';
 cam(g.total,true,lv);boom(lv,p);$("#nx").onclick=function(){if(last)finish();else{g.r++;round()}}}
+/* ===== REKLAMA (AdSense): jedna mała reklama na ekranie końca gry ===== */
+function adOn(){return !!(window.AD_CLIENT&&window.AD_SLOT)}
+function adLoad(){if(!adOn()||document.querySelector('script[src*="adsbygoogle.js"]'))return;var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(AD_CLIENT);document.head.appendChild(s)}
+function adShow(){var b=$("#adbox");if(!b||!adOn())return;
+b.innerHTML='<small>REKLAMA</small><ins class="adsbygoogle adsm" data-ad-client="'+esc(AD_CLIENT)+'" data-ad-slot="'+esc(AD_SLOT)+'"></ins>';
+var ins=b.querySelector("ins"),st=function(){var v=ins.getAttribute("data-ad-status");if(v=="filled"){b.classList.remove("no");b.classList.add("on")}else if(v=="unfilled")b.classList.add("no")};
+try{new MutationObserver(st).observe(ins,{attributes:true,attributeFilter:["data-ad-status"]})}catch(e){}
+setTimeout(function(){if(!ins.getAttribute("data-ad-status"))b.classList.add("no")},6000);
+try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){b.classList.add("no")}}
 function finish(){app.className="left";save(g.total);var d=DEST[di(g.total)],b=g.bestAns;lastT=Date.now();var pr=addScore(myName,g.total,d[0]);
-app.innerHTML='<div class="panel"><div class="big"><b>'+d[0]+'</b><h1 style="margin:4px 0">'+d[1]+'</h1><div class="mut">'+(myName?esc(myName)+", "+d[3].charAt(0).toLowerCase()+d[3].slice(1):d[3])+'</div></div><div class="hint">⭐ Suma: <b>'+g.total+'</b> · 👑 Najrzadsza odpowiedź: <b>'+esc(b?b.name:"—")+'</b> ('+(b?b.pts:0)+') · 🏅 Rekord: <b>'+best()+'</b></div><div class="hint" id="rk">🏆 Sprawdzam miejsce…</div><button onclick="begin()">🚀 Lecimy jeszcze raz</button><button class="g" onclick="home()">🏠 Wróć do lobby</button></div>';pr.then(function(){return Promise.all([getBoard("d",100),getBoard("w",100)])}).then(function(r){var el=$("#rk");if(!el)return;if(!myName.trim()){el.innerHTML="Podaj nick w lobby, aby Twój wynik trafił do rankingu";return}var f=function(a){var i=a.findIndex(function(x){return x.t==lastT||nk(x.n)==nk(myName)});return i<0?">100":"#"+(i+1)};el.innerHTML="🏆 Miejsce dziś: <b>"+f(r[0])+"</b> · w tygodniu: <b>"+f(r[1])+"</b>"})}
-build();(function(){var L=$(".lines"),h="",i;for(i=0;i<80;i++)h+='<i'+(i>=34?' class="x"':'')+' style="left:'+(Math.random()*100)+'%;height:'+(7+Math.random()*16)+'vh;--d:'+(.55+Math.random()*.6)+'s;animation-delay:-'+Math.random()+'s;opacity:'+(.25+Math.random()*.55)+'"></i>';L.innerHTML=h})();home();
+app.innerHTML='<div class="panel"><div class="big"><b>'+d[0]+'</b><h1 style="margin:4px 0">'+d[1]+'</h1><div class="mut">'+(myName?esc(myName)+", "+d[3].charAt(0).toLowerCase()+d[3].slice(1):d[3])+'</div></div><div class="hint">⭐ Suma: <b>'+g.total+'</b> · 👑 Najrzadsza odpowiedź: <b>'+esc(b?b.name:"—")+'</b> ('+(b?b.pts:0)+') · 🏅 Rekord: <b>'+best()+'</b></div><div class="hint" id="rk">🏆 Sprawdzam miejsce…</div><button onclick="begin()">🚀 Lecimy jeszcze raz</button><button class="g" onclick="home()">🏠 Wróć do lobby</button>'+(adOn()?'<div class="adbox" id="adbox"></div>':'')+'</div>';adShow();pr.then(function(){return Promise.all([getBoard("d",100),getBoard("w",100)])}).then(function(r){var el=$("#rk");if(!el)return;if(!myName.trim()){el.innerHTML="Podaj nick w lobby, aby Twój wynik trafił do rankingu";return}var f=function(a){var i=a.findIndex(function(x){return x.t==lastT||nk(x.n)==nk(myName)});return i<0?">100":"#"+(i+1)};el.innerHTML="🏆 Miejsce dziś: <b>"+f(r[0])+"</b> · w tygodniu: <b>"+f(r[1])+"</b>"})}
+build();(function(){var L=$(".lines"),h="",i;for(i=0;i<80;i++)h+='<i'+(i>=34?' class="x"':'')+' style="left:'+(Math.random()*100)+'%;height:'+(7+Math.random()*16)+'vh;--d:'+(.55+Math.random()*.6)+'s;animation-delay:-'+Math.random()+'s;opacity:'+(.25+Math.random()*.55)+'"></i>';L.innerHTML=h})();home();adLoad();
 </script></body></html>
     
