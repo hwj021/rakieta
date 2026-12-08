@@ -56,7 +56,7 @@ d:[
 "Koenigsegg|68",
 "Pagani|70",
 
-// —— 中国品牌（波兰市场在售，逐渐常见）(71–90 pkt) ——
+// —— 中国品牌（波兰市场在售，含电动车）(71–95 pkt) ——
 "BYD|71",
 "Omoda|73",
 "Jaecoo|75",
@@ -70,61 +70,68 @@ d:[
 "GAC|91",
 "Jetour|93",
 "Exlantix|95",
+"Maxus|97|saic maxus",
+"XPeng|99|xpeng motors",
 
-// —— 美国/其他常见但不算烂大街 (96–115 pkt) ——
-"Cadillac|96",
-"Chrysler|98",
-"Dodge|100",
-"Ram|102",
-"Lincoln|104",
-"Buick|106",
-"Pontiac|108",
-"Mercury|110",
-"Hummer|112",
-"Rivian|114",
-"Lucid|116",
+// —— 美国/其他常见但不算烂大街 (100–118 pkt) ——
+"Cadillac|100",
+"Chrysler|102",
+"Dodge|104",
+"Ram|106",
+"Lincoln|108",
+"Buick|110",
+"Pontiac|112",
+"Mercury|114",
+"Hummer|116",
+"Rivian|118",
+"Lucid|120",
 
-// —— 欧洲小众/已停产/冷门 (117–135 pkt) ——
-"Saab|117",
-"Smart|119",
-"Lancia|121",
-"Daihatsu|123",
-"Infiniti|125",
-"Acura|127",
-"Ssangyong|129",
-"Polestar|131",
-"Alpine|133",
-"Donkervoort|135",
+// —— 欧洲小众/已停产/冷门 (121–138 pkt) ——
+"Saab|121",
+"Smart|123",
+"Lancia|125",
+"Daihatsu|127",
+"Infiniti|129",
+"Acura|131",
+"Ssangyong|133",
+"Polestar|135",
+"Alpine|137",
+"Donkervoort|139",
 
-// —— 波兰本土品牌 / 历史品牌 (136–150 pkt) ——
-"FSO|136|fso",
-"Polonez|138|fso polonez",
-"Syrena|140",
-"Warszawa|142|fso warszawa",
-"Żuk|144|zuk;fso zuk",
-"Nysa|146",
-"Tarpan|148",
-"Star|150",
-"Jelcz|152",
-"Autosan|154",
-"Mikrus|156",
+// —— 波兰本土品牌 / 历史品牌 (140–155 pkt) ——
+"FSO|140|fabryka samochodów osobowych",
+"FSC|142|fabryka samochodów ciężarowych",
+"WSK|144|wytwórnia sprzętu komunikacyjnego",
+"FSO Polonez|146|polonez",           // 品牌+车型的历史标识，保留作为品牌别称
+"FSO Warszawa|148|warszawa",         // 历史品牌标识
+"Syrena|150",
+"Żuk|152|zuk",
+"Nysa|154",
+"Tarpan|156",
+"Mikrus|158",
 
-// —— 东欧/苏联已停产品牌 (157–165 pkt) ——
-"Trabant|157",
-"Wartburg|159",
-"Moskwicz|161|moskvich",
-"Wołga|163|wolga",
-"Zaporożec|165|zaporozec",
-"Łada|167|lada",
+// —— 俄罗斯/苏联品牌 (159–170 pkt) ——
+"Lada|159",
+"VAZ|161|avtovaz;awtovaz",
+"UAZ|163|uljanowsk",
+"GAZ|165|gorkowski",
+"Moskwicz|167|moskvich",
+"Zaporożec|169|zaporozec",
 
-// —— 极冷门/车迷限定 / 极小众 (168–180 pkt) ——
-"Venturi|168",
-"Huet|170|huet automobiles",
-"Autozam|172",
-"Bufori|174",
-"Mitsuoka|176|光岡",
-"Wiesmann|178",
-"Spyker|180",
-"Izera|182",
-"Żuk|184|zuk"   // 注：Żuk 已在前文出现，保留一次即可；此处为占位示例，实际使用时请删除重复项
+// —— 乌克兰品牌 (171–180 pkt) ——
+"ZAZ|171|zaporizkyj awtomobilnyj zawod",
+"KrAZ|173|kremenczug",
+"Bogdan|175|bohdan",
+"LAZ|177|lwowski",
+"Eurocar|179|eurocar",
+
+// —— 极冷门/车迷限定 / 极小众 (181–190 pkt) ——
+"Venturi|181",
+"Huet|183|huet automobiles",
+"Autozam|185",
+"Bufori|187",
+"Mitsuoka|189|光岡",
+"Wiesmann|191",
+"Spyker|193",
+"Izera|195"
 ]});

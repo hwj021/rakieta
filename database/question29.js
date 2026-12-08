@@ -99,6 +99,7 @@ d:[
 "Mirari|50|mirari",
 "Kris Kolanus|52|kris kolanus",
 "Dominik Kearney|54|dominik kearney",
+"ksiaze700|55|ksiaze",
 "Postęp Grupa|56|postep grupa",
 "Barthazz Jimson|58|barthazz jimson",
 "Ash|60|ash",
