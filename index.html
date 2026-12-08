@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -77,7 +76,6 @@ button.g{background:rgba(255,255,255,.1);box-shadow:none;margin-top:8px;font-siz
 .bn.l4{color:#ff9d6b}.bn.l5{background:linear-gradient(#fff3b0,#ffb300);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 24px rgba(255,190,60,.9))}
 .flash{position:absolute;inset:0;animation:fl 1.2s ease-out forwards;background:radial-gradient(circle at var(--rx) 72%,#fff,rgba(255,200,100,.55) 35%,transparent 70%)}.flash.f5{background:radial-gradient(circle at var(--rx) 72%,#fff,rgba(255,215,110,.8) 45%,rgba(255,215,110,.25) 90%)}
 .sp{position:absolute;left:var(--rx);bottom:24vh;font-size:clamp(18px,3vmin,32px);animation:spk 1.5s ease-out forwards}
-#snd{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:7;width:auto;padding:8px 12px;font-size:18px;background:rgba(0,0,0,.4);box-shadow:none;border-radius:99px}
 #stage.shk1{--a:1;animation:sh 1.3s}#stage.shk2{--a:2.2;animation:sh 1.7s}
 #pn.pop1{animation:pn1 .4s}#pn.pop2{animation:pn2 .6s}
 #rocket.fly{filter:drop-shadow(0 0 calc(18px*var(--fs,1)) rgba(255,170,90,.75))}
@@ -162,10 +160,10 @@ button.g{background:rgba(255,255,255,.1);box-shadow:none;margin-top:8px;font-siz
 .ad{inset:-45%;border-radius:50%;transform:rotate(-14deg) scaleY(.2);background:radial-gradient(circle closest-side,transparent 0 31%,#fffbe0 35%,#ffc24a 46%,#ff5a1a 64%,rgba(110,18,10,.5) 84%,transparent 100%);filter:blur(.25vmin)}
 .ad.bk{z-index:0;clip-path:inset(0 0 50% 0)}.ad.ft{z-index:2;clip-path:inset(50% 0 0 0)}
 .hole{inset:24%;border-radius:50%;background:#000;z-index:1;box-shadow:0 0 0 .5vmin #ffd9a0,0 0 5vmin 1vmin rgba(255,150,60,.8)}
-#hud{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:66px;z-index:7;padding:9px 14px;border-radius:99px;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
+#hud{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:7;padding:9px 14px;border-radius:99px;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
 #fact{position:fixed;z-index:7;right:12px;top:calc(62px + env(safe-area-inset-top,0px));width:min(310px,calc(100vw - 24px));padding:12px 14px;border-radius:14px;background:rgba(9,12,38,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.2);font-size:14px;line-height:1.4;opacity:0;pointer-events:none}
 #fact b{display:block;color:var(--gold);font-size:16px;margin-bottom:2px}#fact.on{animation:ft 7s forwards}
-@media(max-width:760px){#fact{top:auto;bottom:calc(4px + env(safe-area-inset-bottom,0px));font-size:13px;right:auto;left:50%;transform:translateX(-50%)}#hud{right:62px;font-size:13px;padding:8px 11px}}
+@media(max-width:760px){#fact{top:auto;bottom:calc(4px + env(safe-area-inset-bottom,0px));font-size:13px;right:auto;left:50%;transform:translateX(-50%)}#hud{right:12px;font-size:13px;padding:8px 11px}}
 @keyframes ft{0%{opacity:0;margin-top:-10px}8%,88%{opacity:1;margin-top:0}100%{opacity:0}}
 @keyframes zfl{to{transform:rotate(12deg) translateY(2%)}}
 .lbp{margin-top:14px;padding:14px}.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{width:auto;flex:1;font-size:14px;padding:8px;box-shadow:none;background:rgba(255,255,255,.1)}.tabs button.on{background:linear-gradient(#ff9a52,#f2641a)}
@@ -222,7 +220,7 @@ button.g{background:rgba(255,255,255,.1);box-shadow:none;margin-top:8px;font-siz
 <path d="M20 108H40L45 117Q30 121 15 117Z" fill="url(#kn)"/>
 <path d="M17.5 112.5Q30 116 42.5 112.5" stroke="#aab3cc" stroke-opacity=".5" stroke-width=".8" fill="none"/>
 </svg></div></div>
-<div id="app"></div><div id="fx"></div><div id="hud">📏 0 km</div><div id="fact"></div><button id="snd" onclick="mute=!mute;this.textContent=mute?'🔇':'🔊'">🔊</button>
+<div id="app"></div><div id="fx"></div><div id="hud">📏 0 km</div><div id="fact"></div>
 <script src="config.js"></script>
 <script src="database/database.js"></script>
 <script>
@@ -328,3 +326,4 @@ function finish(){app.className="left";save(g.total);var d=DEST[di(g.total)],b=g
 app.innerHTML='<div class="panel"><div class="big"><b>'+d[0]+'</b><h1 style="margin:4px 0">'+d[1]+'</h1><div class="mut">'+(myName?esc(myName)+", "+d[3].charAt(0).toLowerCase()+d[3].slice(1):d[3])+'</div></div><div class="hint">⭐ Suma: <b>'+g.total+'</b> · 👑 Najrzadsza odpowiedź: <b>'+esc(b?b.name:"—")+'</b> ('+(b?b.pts:0)+') · 🏅 Rekord: <b>'+best()+'</b></div><div class="hint" id="rk">🏆 Sprawdzam miejsce…</div><button onclick="begin()">🚀 Lecimy jeszcze raz</button><button class="g" onclick="home()">🏠 Wróć do lobby</button></div>';pr.then(function(){return Promise.all([getBoard("d",100),getBoard("w",100)])}).then(function(r){var el=$("#rk");if(!el)return;if(!myName.trim()){el.innerHTML="Podaj nick w lobby, aby Twój wynik trafił do rankingu";return}var f=function(a){var i=a.findIndex(function(x){return x.t==lastT||nk(x.n)==nk(myName)});return i<0?">100":"#"+(i+1)};el.innerHTML="🏆 Miejsce dziś: <b>"+f(r[0])+"</b> · w tygodniu: <b>"+f(r[1])+"</b>"})}
 build();(function(){var L=$(".lines"),h="",i;for(i=0;i<80;i++)h+='<i'+(i>=34?' class="x"':'')+' style="left:'+(Math.random()*100)+'%;height:'+(7+Math.random()*16)+'vh;--d:'+(.55+Math.random()*.6)+'s;animation-delay:-'+Math.random()+'s;opacity:'+(.25+Math.random()*.55)+'"></i>';L.innerHTML=h})();home();
 </script></body></html>
+    
