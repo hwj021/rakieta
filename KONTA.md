@@ -31,3 +31,6 @@ Stripe pobiera stałą opłatę od każdej transakcji, więc z 2 $ zostanie wyra
 ## Ranking tylko dla zalogowanych
 Uruchom w SQL Editor plik `setup_ranking.sql`. Od tego momentu baza odrzuca wyniki od niezalogowanych (nawet gdyby ktoś obszedł grę), a każdy wynik dostaje `user_id` konta, które go dodało. Niezalogowany gracz widzi na ekranie końca gry link "Zaloguj się", a po zalogowaniu jego ostatni wynik zapisuje się automatycznie.
 
+## Unikalne nicki
+Uruchom w SQL Editor plik `setup_nicki.sql`. Po pierwszym logowaniu gra prosi o wybór nicku (raz, bez możliwości zmiany). Nick jest unikalny bez względu na wielkość liter, a baza przyjmie wynik tylko pod nickiem konta, które go dodaje. Niezalogowany gracz po grze widzi okno "Nie jesteś zalogowany", a jego wynik nie trafia do rankingu.
+
