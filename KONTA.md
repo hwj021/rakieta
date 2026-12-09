@@ -27,3 +27,7 @@ Użyj trybu testowego Stripe (klucze `test`, karta `4242 4242 4242 4242`), dopie
 
 ## Uwaga
 Stripe pobiera stałą opłatę od każdej transakcji, więc z 2 $ zostanie wyraźnie mniej. Sprzedaż cyfrowa w UE wymaga też m.in. regulaminu, polityki prywatności i informacji o prawie odstąpienia. Sprawdź to u księgowego lub prawnika.
+
+## Ranking tylko dla zalogowanych
+Uruchom w SQL Editor plik `setup_ranking.sql`. Od tego momentu baza odrzuca wyniki od niezalogowanych (nawet gdyby ktoś obszedł grę), a każdy wynik dostaje `user_id` konta, które go dodało. Niezalogowany gracz widzi na ekranie końca gry link "Zaloguj się", a po zalogowaniu jego ostatni wynik zapisuje się automatycznie.
+
