@@ -153,5 +153,9 @@ d:[
 "Bisz|66",
 "ZIP Skład|66",
 "Ryfa Ri|70",
-"Sarius|70"
+"Sarius|70",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Okekel|36",
+"Swyzze|66"
 ]});

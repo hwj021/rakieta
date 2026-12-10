@@ -114,6 +114,7 @@ d:[
 "Elbrus|99",
 "Atlantic|100",
 "Pit Bull West Coast|101|pit bull",
+"True Religion|100|true religion",
 "Moschino|102",
 "Only|103",
 "Wólczanka|104|wolczanka",
@@ -160,7 +161,6 @@ d:[
 
 // —— 156–168 pkt ——
 "Rick Owens|156|rick owens;drkshdw",
-"True Religion|158|true religion",
 "Moncler|160|moncler",
 "Loewe|162|loewe",
 "Maison Margiela|164|maison margiela;mm6",

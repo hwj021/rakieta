@@ -118,5 +118,9 @@ d:[
 "Lark|87",
 "Maxcom|88",
 "Vestel|89",
-"Arçelik|90|arcelik"
+"Arçelik|90|arcelik",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Attack Shark|82",
+"Endorfy|75|viro plus;viro;silentiumpc;spc gear"
 ]});

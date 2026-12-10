@@ -121,5 +121,8 @@ d:[
 "Motörhead|87|motorhead",
 "Kings of Leon|88",
 "The Police|89|police",
-"Duran Duran|90"
+"Duran Duran|90",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"White Widow|86"
 ]});

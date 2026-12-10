@@ -317,5 +317,8 @@ d:[
 "Stalprodukt|105",
 "Cognor|105",
 "Wielton|110",
-"Mabion|130"
+"Mabion|130",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Stalco|70"
 ]});

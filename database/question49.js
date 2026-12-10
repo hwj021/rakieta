@@ -98,5 +98,8 @@ d:[
 "Dariusz Wdowczyk|87|wdowczyk",
 "Tomasz Wałdoch|88|waldoch;wałdoch;tomasz waldoch",
 "Krzysztof Warzycha|89|warzycha",
-"Wojciech Kowalewski|90|kowalewski"
+"Wojciech Kowalewski|90|kowalewski",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Oskar Pietuszewski|28|pietuszewski"
 ]});

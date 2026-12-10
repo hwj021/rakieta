@@ -20,7 +20,7 @@ d:[
 "Walentynki|14|walentynki",
 "Halloween|15",
 "Prima Aprilis|16",
-"Narodowe Święto Niepodległości|17|11 listopada;niepodległość",
+"Narodowe Święto Niepodległości|17|11 listopada;niepodległość;święto niepodległości;swieto niepodleglosci;dzień niepodległości polski;dzien niepodleglosci polski;polski dzień niepodległości;polski dzien niepodleglosci",
 "Święto Konstytucji 3 Maja|18|3 maja;konstytucja 3 maja",
 "Wigilia|19",
 "Sylwester|20",

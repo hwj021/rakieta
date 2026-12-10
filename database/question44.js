@@ -154,5 +154,9 @@ d:[
 "Wróżka|88|wrozka",
 "Astrolog|89",
 "Spiker|89",
-"Gawędziarz|90|gawedziarz"
+"Gawędziarz|90|gawedziarz",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Magazynier|30",
+"Drukarz|62"
 ]});

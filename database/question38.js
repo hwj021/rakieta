@@ -132,5 +132,9 @@ d:[
 "Hay Day|88",
 "Plants vs. Zombies|88|plants vs zombies;pvz",
 "Fruit Ninja|89",
-"Temple Run|90"
+"Temple Run|90",
+
+// —— dodane z Discorda (grudzień 2026) ——
+"Muck|80",
+"Rob Run|90"
 ]});
