@@ -4,7 +4,7 @@ registerQuestion(31,{
 e:"👕",
 q:"Wymień markę odzieżową",
 d:[
-// —— 最知名/主流 (1–20 pkt) ——
+// —— 1–20 pkt ——
 "Nike|1",
 "Adidas|2",
 "Zara|3",
@@ -26,7 +26,7 @@ d:[
 "New Balance|19",
 "Outhorn|20",
 
-// —— 常见/广为人知 (21–40 pkt) ——
+// —— 21–40 pkt ——
 "Louis Vuitton|21|lv",
 "Pull&Bear|22|pull and bear",
 "Mohito|23",
@@ -48,7 +48,7 @@ d:[
 "Diverse|39",
 "Champion|40",
 
-// —— 流行/中端 (41–60 pkt) ——
+// —— 41–60 pkt ——
 "Uniqlo|41",
 "Fila|42",
 "Wrangler|43",
@@ -70,7 +70,7 @@ d:[
 "Lee|59",
 "Gap|60",
 
-// —— 较小众/设计师/街头 (61–90 pkt) ——
+// —— 61–90 pkt ——
 "Balenciaga|61",
 "Hermès|62|hermes",
 "Benetton|63|united colors of benetton",
@@ -102,7 +102,7 @@ d:[
 "Vero Moda|89",
 "s.Oliver|90|s oliver",
 
-// —— 补充：波兰品牌 / 地区性 (91–130 pkt) ——
+// —— 91–130 pkt ——
 "Vistula|91",
 "Prosto|92",
 "Helly Hansen|93",
@@ -135,7 +135,7 @@ d:[
 "Greenpoint|120",
 "Cottonfield|121",
 
-// —— 补充：波兰设计师 / premium / 海外知名 (122–140 pkt) ——
+// —— 122–140 pkt ——
 "MISBHV|122|misbhv",
 "Magda Butrym|124|magda butrym",
 "The Odder Side|126|the odder side",
@@ -147,7 +147,7 @@ d:[
 "Clothstore|138|clothstore",
 "Talya|140|talya",
 
-// —— 补充：全球街头/潮牌 (141–155 pkt) ——
+// —— 141–155 pkt ——
 "BAPE|141|bape;a bathing ape",
 "ENRAGE|142|enrage",
 "Vetements|143|vetements",
@@ -158,7 +158,7 @@ d:[
 "Denim Tears|153|denim tears",
 "Rhude|155|rhude",
 
-// —— 补充：设计师/前卫/小众 (156–168 pkt) ——
+// —— 156–168 pkt ——
 "Rick Owens|156|rick owens;drkshdw",
 "True Religion|158|true religion",
 "Moncler|160|moncler",

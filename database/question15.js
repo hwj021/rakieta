@@ -4,7 +4,7 @@ registerQuestion(15,{
 e:"🚗",
 q:"Wymień markę samochodu",
 d:[
-// —— 最知名/最容易被想到 (1–20 pkt) ——
+// —— 1–20 pkt ——
 "Toyota|1",
 "Volkswagen|2|vw",
 "Skoda|3|škoda;skoda",
@@ -26,7 +26,7 @@ d:[
 "Dacia|19",
 "Volvo|20",
 
-// —— 常见品牌/中端主流 (21–45 pkt) ——
+// —— 21–45 pkt ——
 "Suzuki|21",
 "Mitsubishi|23",
 "Chevrolet|25",
@@ -41,7 +41,7 @@ d:[
 "Tesla|43",
 "MG|45",
 
-// —— 豪华/超跑/高性能 (46–70 pkt) ——
+// —— 46–70 pkt ——
 "Porsche|46",
 "Ferrari|48",
 "Lamborghini|50",
@@ -56,7 +56,7 @@ d:[
 "Koenigsegg|68",
 "Pagani|70",
 
-// —— 中国品牌（波兰市场在售，含电动车）(71–95 pkt) ——
+// —— 71–95 pkt ——
 "BYD|71",
 "Omoda|73",
 "Jaecoo|75",
@@ -73,7 +73,7 @@ d:[
 "Maxus|97|saic maxus",
 "XPeng|99|xpeng motors",
 
-// —— 美国/其他常见但不算烂大街 (100–118 pkt) ——
+// —— 100–118 pkt ——
 "Cadillac|100",
 "Chrysler|102",
 "Dodge|104",
@@ -86,7 +86,7 @@ d:[
 "Rivian|118",
 "Lucid|120",
 
-// —— 欧洲小众/已停产/冷门 (121–138 pkt) ——
+// —— 121–138 pkt ——
 "Saab|121",
 "Smart|123",
 "Lancia|125",
@@ -98,19 +98,19 @@ d:[
 "Alpine|137",
 "Donkervoort|139",
 
-// —— 波兰本土品牌 / 历史品牌 (140–155 pkt) ——
+// —— 140–155 pkt ——
 "FSO|140|fabryka samochodów osobowych",
 "FSC|142|fabryka samochodów ciężarowych",
 "WSK|144|wytwórnia sprzętu komunikacyjnego",
-"FSO Polonez|146|polonez",           // 品牌+车型的历史标识，保留作为品牌别称
-"FSO Warszawa|148|warszawa",         // 历史品牌标识
+"FSO Polonez|146|polonez",
+"FSO Warszawa|148|warszawa",
 "Syrena|150",
 "Żuk|152|zuk",
 "Nysa|154",
 "Tarpan|156",
 "Mikrus|158",
 
-// —— 俄罗斯/苏联品牌 (159–170 pkt) ——
+// —— 159–170 pkt ——
 "Lada|159",
 "VAZ|161|avtovaz;awtovaz",
 "UAZ|163|uljanowsk",
@@ -118,14 +118,14 @@ d:[
 "Moskwicz|167|moskvich",
 "Zaporożec|169|zaporozec",
 
-// —— 乌克兰品牌 (171–180 pkt) ——
+// —— 171–180 pkt ——
 "ZAZ|171|zaporizkyj awtomobilnyj zawod",
 "KrAZ|173|kremenczug",
 "Bogdan|175|bohdan",
 "LAZ|177|lwowski",
 "Eurocar|179|eurocar",
 
-// —— 极冷门/车迷限定 / 极小众 (181–190 pkt) ——
+// —— 181–190 pkt ——
 "Venturi|181",
 "Huet|183|huet automobiles",
 "Autozam|185",

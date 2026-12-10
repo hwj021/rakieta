@@ -3,8 +3,8 @@
    Plik pytania wywołuje registerQuestion(numer,{e:emoji,q:treść,d:[odpowiedzi]}).
 
    JAK DODAĆ NOWE PYTANIE:
-   1. Skopiuj dowolny plik questionN.js i nazwij go kolejnym numerem (np. question32.js).
-   2. Zmień numer w registerQuestion(...), emoji (e), treść (q) i listę odpowiedzi (d).
+   1. Skopiuj dowolny plik questionN.js i nazwij go kolejnym numerem (np. question51.js).
+   2. Zmień numer w registerQuestion(...) – ma być taki sam jak numer pliku (każde ID musi być unikalne), emoji (e), treść (q) i listę odpowiedzi (d).
    3. Dodaj ten numer do listy QUESTIONS poniżej.
    JAK USUNĄĆ PYTANIE: usuń jego numer z listy QUESTIONS (plik może zostać).
 
@@ -12,7 +12,7 @@
    excludeBig:true  – pomija odpowiedzi, które są w pytaniu z flagą bigCities
    bigCities:true   – oznacza pytanie o duże miasta (używane do filtrowania powyżej) */
 
-var QUESTIONS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31];
+var QUESTIONS=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50];
 
 var CATS=[];
 function registerQuestion(n,c){c.id=n;CATS.push(c)}

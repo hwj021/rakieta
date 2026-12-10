@@ -1,6 +1,6 @@
-/* Pytanie 17: Wymień walutę
+/* Pytanie 35: Wymień walutę
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(17,{
+registerQuestion(35,{
 e:"💰",
 q:"Wymień walutę",
 d:[

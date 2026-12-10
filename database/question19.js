@@ -39,6 +39,7 @@ d:[
 "Podnoszenie ciężarów|36|podnoszenie ciezarow;sztangi",
 "Szermierka|36",
 "Wspinaczka|36",
+"Tajski boks|37|boks tajski;muay thai;muaythai;thai boxing",
 "Biathlon|38",
 "Łucznictwo|38|lucznictwo",
 "Squash|38",

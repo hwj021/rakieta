@@ -4,7 +4,7 @@ registerQuestion(30,{
 e:"🏭",
 q:"Wymień polską firmę",
 d:[
-// —— 最知名/巨头 (1–20 pkt) ——
+// —— 1–20 pkt ——
 "Orlen|1|pkn orlen",
 "PKO BP|2|pko",
 "CD Projekt|3|cd projekt red;cdpr",
@@ -26,7 +26,7 @@ d:[
 "PGNiG|19",
 "Cyfrowy Polsat|20|polsat",
 
-// —— 大型/广为人知 (21–50 pkt) ——
+// —— 21–50 pkt ——
 "Tauron|21",
 "Energa|22",
 "CCC|23",
@@ -58,7 +58,7 @@ d:[
 "Apart|49",
 "Bakoma|50",
 
-// —— 知名品牌/中型企业 (51–85 pkt) ——
+// —— 51–85 pkt ——
 "Zelmer|51",
 "Pesa|52",
 "Asseco|53",
@@ -95,7 +95,7 @@ d:[
 "Newag|84",
 "Yato|85",
 
-// —— 补充：金融/科技 (86–105 pkt) ——
+// —— 86–105 pkt ——
 "XTB|86|xtb sa",
 "Totalizator Sportowy|88|totalizator sportowy",
 "Eurocash|90",
@@ -108,7 +108,7 @@ d:[
 "TIM SA|104|tim sa",
 "Auto Partner|106|auto partner",
 
-// —— 补充：零售/消费品牌 (107–120 pkt) ——
+// —— 107–120 pkt ——
 "Dino Polska|107|dino",
 "Biedronka|109|biedronka",
 "Reserved|111",
@@ -118,7 +118,7 @@ d:[
 "Sinsay|119",
 "Wólczanka|120|wolczanka",
 
-// —— 补充：食品/饮料 (121–135 pkt) ——
+// —— 121–135 pkt ——
 "Winiary|121",
 "Ludwik|123",
 "Biały Jeleń|125|bialy jelen",
@@ -128,7 +128,7 @@ d:[
 "Animex Foods|133|animex",
 "Wosana|135",
 
-// —— 补充：工业/制造 (136–150 pkt) ——
+// —— 136–150 pkt ——
 "Famur|136",
 "Apator|138",
 "Wipasz|140",
@@ -138,7 +138,7 @@ d:[
 "Soraya|148",
 "Inea|150",
 
-// —— 补充：其他 (151–160 pkt) ——
+// —— 151–160 pkt ——
 "Swarzędz|151|swarzedz",
 "Lirene|153",
 "Gerlach|155",

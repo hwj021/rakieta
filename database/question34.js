@@ -1,6 +1,6 @@
-/* Pytanie 47: Wymień święto lub dzień świąteczny
+/* Pytanie 34: Wymień święto lub dzień świąteczny
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(47,{
+registerQuestion(34,{
 e:"🎉",
 q:"Wymień święto lub dzień świąteczny",
 d:[
@@ -32,7 +32,7 @@ d:[
 "Wielka Sobota|24",
 "Poniedziałek Wielkanocny|25|lanys poniedzialek",
 "Wniebowzięcie Najświętszej Maryi Panny|26|15 sierpnia;wniebowziecie",
-"Święto Wojska Polskiego|27|15 sierpnia",
+"Święto Wojska Polskiego|27",
 "Święto Flagi|28|dzień flagi;2 maja",
 "Dzień Pamięci Żołnierzy Wyklętych|29|1 marca;żołnierze wyklęci",
 "Święto Pracy|30|1 maja;dzień pracy",

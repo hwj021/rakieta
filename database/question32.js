@@ -1,10 +1,10 @@
-/* Pytanie 45: Wymień horror
+/* Pytanie 32: Wymień horror
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(45,{
+registerQuestion(32,{
 e:"👻",
 q:"Wymień horror",
 d:[
-// ——  najbardziej znane /入门级 (1–15 pkt) ——
+// —— 1–15 pkt ——
 "The Shining|1|lśnienie;lsnienie",
 "The Exorcist|2|egzorcysta",
 "Halloween|3",
@@ -29,8 +29,8 @@ d:[
 "Evil Dead II|20|martwe zło 2;martwe zlo 2",
 "Dawn of the Dead|21|świt żywych trupów;swit zywych trupow",
 "Night of the Living Dead|22|noc żywych trupów;noc zywych trupow",
-"Ringu|23|ring;the ring",
-"Ju-on|24|klątwa;klatwa;the grudge",
+"Ringu|23",
+"Ju-on|24",
 "The Blair Witch Project|25|blair witch",
 "Paranormal Activity|26",
 "Saw|27|piła;pila",

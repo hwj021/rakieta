@@ -4,7 +4,7 @@ registerQuestion(16,{
 e:"🌊",
 q:"Wymień polską rzekę",
 d:[
-// —— 主干与最知名河流 (1–25 pkt) ——
+// —— 1–25 pkt ——
 "Wisła|1|wisla",
 "Odra|2",
 "Warta|3",
@@ -29,7 +29,7 @@ d:[
 "Parsęta|24|parseta",
 "Rega|25",
 
-// —— 主要支流与常见河流 (26–45 pkt) ——
+// —— 26–45 pkt ——
 "Słupia|26|slupia",
 "Wda|27",
 "Biebrza|28",
@@ -51,7 +51,7 @@ d:[
 "Czarna Hańcza|44|czarna hancza",
 "Kwisa|45",
 
-// —— 中型支流与区域性河流 (46–65 pkt) ——
+// —— 46–65 pkt ——
 "Obra|46",
 "Mała Panew|47|mala panew",
 "Regalica|48",
@@ -73,7 +73,7 @@ d:[
 "Szreniawa|64",
 "Wełna|65|welna",
 
-// —— 较小支流与冷门溪流 (66–85 pkt) ——
+// —— 66–85 pkt ——
 "Wilga|66",
 "Dłubnia|67|dlubnia",
 "Narewka|68",
@@ -94,7 +94,7 @@ d:[
 "Raciążnica|83|raciacznica",
 "Skrwa|84",
 
-// —— 更小的溪流、沿海小河与区域名称 (86–105 pkt) ——
+// —— 86–105 pkt ——
 "Łupawa|86|lupawa",
 "Łeba|87|leba",
 "Reda|88",
@@ -116,7 +116,7 @@ d:[
 "Huczwa|104",
 "Ług|105|lug",
 
-// —— 非常冷门/支流的支流 (106–120 pkt) ——
+// —— 106–120 pkt ——
 "Nurzec|106",
 "Muchawiec|107",
 "Leśna|108|lesna",
@@ -136,14 +136,14 @@ d:[
 "Lubaczówka|122|lubaczowka",
 
 // —— RZEKI ŁÓDZKIE (uzupełnienie, 123–160 pkt) ——
-"Łódka|123|lodka;ostroga;starowiejska",
+"Łódka|123|lodka",
 "Jasień|124|jasien",
-"Sokołówka|125|sokolowka;brzoza;złota woda;czerwona woda",
+"Sokołówka|125|sokolowka",
 "Lamus|126",
 "Olechówka|127|olechowka",
 "Aniołówka|128|aniolowka",
 "Augustówka|129|augustowka",
-"Bałutka|130|balutka;jamnica;solówka;suljanka",
+"Bałutka|130|balutka",
 "Brzoza|131",
 "Dobrzynka|132|dobrzynka",
 "Gadka|133",

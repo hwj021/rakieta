@@ -1,6 +1,6 @@
-/* Pytanie 16: Wymień postać z Gwiezdnych Wojen
+/* Pytanie 33: Wymień postać z Gwiezdnych Wojen
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(16,{
+registerQuestion(33,{
 e:"⚔️",
 q:"Wymień postać z Gwiezdnych Wojen",
 d:[

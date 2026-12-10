@@ -1,6 +1,6 @@
-/* Pytanie 46: Wymień postać z Wiedźmina
+/* Pytanie 21: Wymień postać z Wiedźmina
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(46,{
+registerQuestion(21,{
 e:"🐺",
 q:"Wymień postać z Wiedźmina",
 d:[
@@ -188,7 +188,6 @@ d:[
 "Artorius Vigo|173",
 "Dearg Ruadhri|174|czerwoni jeźdźcy",
 "Kistrin|175",
-"Freixenet|176",
 "Tiziana Frevi|177",
 "Addario Bach|178|addarion",
 "Vimme Vivaldi|179|vivaldi",

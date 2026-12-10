@@ -4,7 +4,7 @@ registerQuestion(29,{
 e:"🎤",
 q:"Wymień polskiego rapera",
 d:[
-// —— 最知名/主流 (1–20 pkt) ——
+// —— 1–20 pkt ——
 "Mata|3",
 "Quebonafide|4|quebo",
 "Taco Hemingway|4|taco",
@@ -22,7 +22,7 @@ d:[
 "Sentino|20",
 "Oki|20",
 
-// —— 常见/中坚力量 (21–40 pkt) ——
+// —— 21–40 pkt ——
 "Chada|22",
 "Kaz Bałagane|24|kaz balagane",
 "Gedz|24",
@@ -42,11 +42,12 @@ d:[
 "Jan-rapowanie|36|jan rapowanie",
 "Bonson|36",
 "Pro8l3m|38|problem",
+"Belmondo|38",
 "Kuban|40",
 "Słoń|40|slon",
 "Doniu|40",
 
-// —— 较小众/地区性 (41–60 pkt) ——
+// —— 41–60 pkt ——
 "Mikser|42",
 "Vienio|42",
 "Włodi|44|wlodi",
@@ -85,7 +86,7 @@ d:[
 "Beteo|58",
 "Mielzky|58",
 
-// —— 地下/独立/新锐 (61–112 pkt) ——
+// —— 61–112 pkt ——
 "Lingo|22|lingo",
 "Wane|24|wane",
 "Młody West|26|mlody west;mlodywest",

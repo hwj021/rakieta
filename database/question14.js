@@ -4,7 +4,7 @@ registerQuestion(14,{
 e:"🥤",
 q:"Wymień napój",
 d:[
-// —— 基础/最常见 (1–20 pkt) ——
+// —— Najpopularniejsze (1–20 pkt) ——
 "Woda|1|woda mineralna;woda źródlana",
 "Herbata|2|tea",
 "Kawa|2|coffee",
@@ -39,7 +39,7 @@ d:[
 "Białe wino|20|wino białe;wino biale",
 "Czerwone wino|20|wino czerwone",
 
-// —— 流行品牌/常见品类 (21–40 pkt) ——
+// —— Popularne marki i napoje (21–40 pkt) ——
 "Tymbark|21",
 "Kubuś|22|kubus",
 "Pysio|23",
@@ -62,7 +62,7 @@ d:[
 "Dr Pepper|32",
 "Schweppes|33",
 "Tonik|33|tonic",
-"Ginger ale|34|gingerAle",
+"Ginger ale|34|ginger ale",
 "Oranżada Hellena|35|oranzada hellena;hellena",
 "Hoop Cola|36|hoop",
 "Koral Ekipa|37|koral",
@@ -75,7 +75,7 @@ d:[
 "Grappa|42",
 "Piccolo|43",
 
-// —— 水/矿泉水品牌 (44–60 pkt) ——
+// —— Wody mineralne (44–60 pkt) ——
 "Żywiec Zdrój|44|zywiec zdroj",
 "Cisowianka|45",
 "Nałęczowianka|46|naleczowianka",
@@ -94,7 +94,7 @@ d:[
 "Wielka Pieniawa|59|wielka pieniawa",
 "Zuber|60",
 
-// —— 果汁/果汁饮料 (61–80 pkt) ——
+// —— Soki i napoje owocowe (61–80 pkt) ——
 "Sok multiwitamina|61|multiwitamina",
 "Sok pomidorowy|62",
 "Sok marchwiowy|63",
@@ -111,31 +111,27 @@ d:[
 "Sok z aronii|74|sok z aronii",
 "Sok z rokitnika|75|sok z rokitnika",
 "Nektar|76|nektar owocowy",
-"Napój owocowy|77|napoj owocowy",
 "Bracia Sadownicy|78|bracia sadownicy",
 "Dolina Czerska|79|dolina czerska",
 "Look Food|80|look food",
 
-// —— 能量饮料/运动饮料 (81–90 pkt) ——
-"Napój izotoniczny|81|napoj izotoniczny;izotonik",
-"Napój energetyczny|82|napoj energetyczny;energetyk",
+// —— Napoje energetyczne (81–90 pkt) ——
 "DZIK Energy|83|dzik energy;dzik",
 "DZIK Zero|84|dzik zero",
 "DZIK Boost|85|dzik boost",
-"WK DZIK|86|wk dzik",
 "WKD Blue|87|wkd blue",
 "WKD X|88|wkd x",
 "WKD Vibe|89|wkd vibe",
 "Burn|90",
+"Rockstar|91",
+"Prime|92|prime hydration",
+"Lipton Ice Tea|93|lipton ice tea",
 
-// —— 乳制品饮料 (91–95 pkt) ——
-"Kefir|91",
-"Maślanka|92|maslanka",
-"Jogurt pitny|93|jogurt pitny",
+// —— Napoje mleczne (91–95 pkt) ——
 "Ayran|94",
 "Kumys|95",
 
-// —— 植物/传统/健康饮料 (96–110 pkt) ——
+// —— Tradycyjne i zdrowe (96–110 pkt) ——
 "Kwas chlebowy|96|kwas chlebowy",
 "Kombucha|97",
 "Yerba mate|98|yerba mate;mate",
@@ -152,8 +148,7 @@ d:[
 "Poncz|109|poncz",
 "Ratafia|110|ratafia",
 
-// —— 即饮酒精饮料 (RTD) / 预调酒 (111–120 pkt) ——
-"WKD|111",
+// —— Gotowe drinki i cydry (111–120 pkt) ——
 "Dzik Cider|112|dzik cider",
 "Dzik 0% Cider|113|dzik 0%;dzik bezalkoholowy",
 "CyderInn|114|cyderinn",
@@ -162,9 +157,8 @@ d:[
 "Cin Cin Free|117|cin cin free",
 "Piccolo bezalkoholowy|118|piccolo bezalkoholowy",
 "Koktajl|119|koktajl",
-"Drink|120|drink",
 
-// —— 烈酒/酒精饮料补充 (121–130 pkt) ——
+// —— Alkohole mocne (121–130 pkt) ——
 "Whisky|121|whiskey",
 "Rum|122",
 "Gin|123",
@@ -179,7 +173,7 @@ d:[
 "Absolwent|132",
 "Bols|133",
 
-// —— 啤酒品牌补充 (134–145 pkt) ——
+// —— Piwa (134–145 pkt) ——
 "Tyskie|134",
 "Lech|135",
 "Żywiec|136|zywiec",
@@ -195,7 +189,7 @@ d:[
 "Lech Free|146|lech free",
 "Warka Radler|147|warka radler",
 
-// —— 其他/小众/地区性饮料 (148–160 pkt) ——
+// —— Koktajle, kawy i inne (148–160 pkt) ——
 "Piña colada|148|pina colada",
 "Mojito|149",
 "Margarita|150",
@@ -215,7 +209,6 @@ d:[
 "Frugo Zielony|164|frugo zielony",
 "Oshee Vitamin|165|oshee vitamin",
 "4move Zero|166|4move zero",
-"Black Energy|167|black energy",
 "Tiger Mental|168|tiger mental",
 "N-Gine Zero|169|n-gine zero",
 "Roko Black|170|roko black"

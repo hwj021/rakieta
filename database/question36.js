@@ -1,7 +1,7 @@
 
-/* Pytanie 18: Wymień język świata
+/* Pytanie 36: Wymień język świata
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(18,{
+registerQuestion(36,{
 e:"🗣️",
 q:"Wymień język świata",
 d:[
