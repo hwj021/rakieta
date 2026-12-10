@@ -28,6 +28,7 @@ d:[
 "Perfect|15",
 "Budka Suflera|15",
 "Kult|16",
+"OiO|17|oio;o.i.o",
 "Myslovitz|17",
 "Hey|17",
 "Czerwone Gitary|18",
