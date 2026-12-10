@@ -332,7 +332,12 @@ function lev(a,b){var p=[],i,j,c;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.len
 CATS.forEach(function(c){if(c.bigCities)c.d.forEach(function(x){bigNames[norm(x.split("|")[0])]=1})});
 CATS.forEach(function(c){var seen={};c.items=c.d.map(function(x){var p=x.split("|");return{name:p[0],pts:+p[1],keys:[norm(p[0])].concat((p[2]||"").split(";").filter(Boolean).map(norm))}}).filter(function(it){var k=it.keys[0];if(c.excludeBig&&(bigNames[k]||k=="warszawa praga"||k=="nowa huta"))return false;if(seen[k])return false;seen[k]=1;return true}).sort(function(a,b){return b.pts-a.pts})});
 function find(c,v){var n=norm(v),best=null;c.items.forEach(function(it){it.keys.forEach(function(k){if(k==n)best=it})});return best}
-function suggest(c,v){var n=norm(v),best=null,bd=99,pre=null;if(n.length<2)return null;c.items.forEach(function(it){it.keys.forEach(function(k){var d=lev(k,n),lim=Math.max(1,Math.round(Math.max(k.length,n.length)*.34));if(d<=lim&&d<bd){bd=d;best=it}if(!pre&&n.length>=3&&k.length>=4&&(k.indexOf(n)==0||n.indexOf(k)==0))pre=it})});return best||pre}
+function suggest(c,v){var n=norm(v),best=null,bd=99,tie=false,pre=null,preN=0;if(n.length<4)return null;
+c.items.forEach(function(it){it.keys.forEach(function(k){var L=Math.max(k.length,n.length),lim=L<=5?1:L<=9?1:L<=13?2:3;
+if(Math.abs(k.length-n.length)>lim||k.charAt(0)!=n.charAt(0))return;
+var d=lev(k,n);if(d<=lim){if(d<bd){bd=d;best=it;tie=false}else if(d==bd&&it!==best)tie=true}
+if(k.length>=5&&n.length>=4&&n.length>=k.length*.7&&k.indexOf(n)==0){if(pre&&pre!==it)preN++;pre=pre||it}})});
+if(best&&!tie)return best;if(!best&&pre&&!preN)return pre;return null}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function tier(p){return p>=90?["LEGENDARNA 👑","t4"]:p>=70?["EPICKA 🔥","t3"]:p>=40?["RZADKA ✨","t2"]:p>=15?["POSPOLITA 🙂","t1"]:["NUDA 😴","t0"]}
 var lastT=0,lbReq=0,lbMode="local";
