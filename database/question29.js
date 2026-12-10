@@ -131,5 +131,27 @@ d:[
 "Więcej Thc Klika|106|wiecej thc klika",
 "TZWM|108|tzwm",
 "Święty|110|swiety",
-"toMCzak/Klemens|112|tomczak/klemens"
+"toMCzak/Klemens|112|tomczak/klemens",
+
+// —— uzupełnienie ——
+"Popek|26|popek monster",
+"Kali|28",
+"Fisz|36|fisz emade",
+"Abradab|40",
+"Kaliber 44|50",
+"Dixon37|50",
+"White 2115|52",
+"WWO|54|włodi wo",
+"Hemp Gru|54",
+"Miły ATZ|55",
+"Zeamsone|58",
+"Kartky|60",
+"Molesta Ewenement|60|molesta",
+"Opał|62",
+"Young Igi|62",
+"Slums Attack|64",
+"Bisz|66",
+"ZIP Skład|66",
+"Ryfa Ri|70",
+"Sarius|70"
 ]});

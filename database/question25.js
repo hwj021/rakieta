@@ -57,4 +57,15 @@ d:[
 "Baku|74",
 "Vaduz|74",
 "Prisztina|80|pristina",
-"Astana|82"]});
+"Astana|82",
+
+// —— uzupełnienie ——
+"Tórshavn|70|thorshavn",
+"Douglas|85",
+"Gibraltar|88",
+"Tyraspol|88",
+"Saint Helier|90",
+"Mariehamn|90",
+"Saint Peter Port|92",
+"Suchumi|94"
+]});

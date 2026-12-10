@@ -64,4 +64,8 @@ d:[
 "Guernsey|84",
 "Wyspy Alandzkie|88|aland",
 "Naddniestrze|90|transnistria",
-"Cypr Północny|94|polnocny cypr"]});
+"Cypr Północny|94|polnocny cypr",
+
+// —— uzupełnienie ——
+
+]});

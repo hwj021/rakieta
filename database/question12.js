@@ -120,4 +120,9 @@ d:[
 "Marula|94",
 "Cupuacu|95",
 "Loganberry|95",
-"Malinojeżyna|95|malinojezyna"]});
+"Malinojeżyna|95|malinojezyna",
+
+// —— uzupełnienie ——
+"Salak|90|owoc węża",
+"Ugli|94"
+]});

@@ -56,4 +56,11 @@ d:[
 "Crocubot|66",
 "Blim Blam|70",
 "Davin|70",
-"Revolio Clockberg Jr.|72|revolio clockberg"]});
+"Revolio Clockberg Jr.|72|revolio clockberg",
+
+// —— uzupełnienie ——
+"Tiny Rick|44",
+"Mr. Beauregard|66|beauregard",
+"President Curtis|70|curtis",
+"Ethan|74"
+]});

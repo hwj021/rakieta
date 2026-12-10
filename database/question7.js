@@ -164,4 +164,19 @@ d:[
 "Sepia|90",
 "Ultramaryna|90",
 "Umbra|92",
-"Holograficzny|94"]});
+"Holograficzny|94",
+
+// —— uzupełnienie ——
+"Lila|60",
+"Pastelowy|74",
+"Brunatny|76",
+"Jasnoczerwony|78",
+"Brudny róż|80",
+"Ciemnoróżowy|82",
+"Ciemnopomarańczowy|84",
+"Jasnopomarańczowy|84",
+"Zieleń limonkowa|88",
+"Siny|90",
+"Żółtozielony|90",
+"Bladozielony|92"
+]});

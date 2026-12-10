@@ -116,4 +116,12 @@ d:[
 "Hass|84",
 "Protaktyn|84",
 "Tenes|84",
-"Liwermor|86"]});
+"Liwermor|86",
+
+// —— uzupełnienie ——
+"Iryd|60|iridium",
+"Ind|70|indium",
+"Astat|72|astatine",
+"Technet|74|technetium",
+"Frans|76|francium"
+]});

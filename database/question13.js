@@ -78,4 +78,29 @@ d:[
 "Cykoria sałatowa|78|cykoria salatowa",
 "Skorzonera|80|salsefia",
 "Lollo rosso|82",
-"Marchew biała|88"]});
+"Marchew biała|88",
+
+// —— uzupełnienie ——
+"Kapusta biała|30",
+"Fasolka szparagowa|34|fasola szparagowa;szparagowa",
+"Burak ćwikłowy|34|ćwikła",
+"Papryka czerwona|35",
+"Pomidor koktajlowy|36|pomidorki koktajlowe;koktajlowe",
+"Papryka żółta|38",
+"Papryka zielona|38",
+"Bób|40",
+"Szalotka|46",
+"Cebula dymka|48|dymka",
+"Kukurydza cukrowa|48",
+"Seler korzeniowy|50",
+"Sałata lodowa|50",
+"Sałata rzymska|52",
+"Cebula biała|52",
+"Sałata masłowa|54",
+"Pietruszka korzeń|56|korzeń pietruszki",
+"Dynia piżmowa|58",
+"Pomidor malinowy|62",
+"Kiełki|70",
+"Romanesco|76",
+"Mizuna|88"
+]});

@@ -60,4 +60,13 @@ d:[
 "Fear the Wolves|92",
 "Scavengers|92",
 "Super People|92",
-"Islands of Nyne|94"]});
+"Islands of Nyne|94",
+
+// —— uzupełnienie ——
+"Rumbleverse|76",
+"PUBG Lite|80",
+"Blood Strike|80",
+"Crab Game|80",
+"Black Squad|86",
+"Zombs Royale|90"
+]});

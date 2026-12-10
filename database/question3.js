@@ -136,4 +136,14 @@ d:[
 "Aye-aye|92|aye aye",
 "Dik-dik|94|dik dik",
 "Indris|94",
-"Tenrek|94"]});
+"Tenrek|94",
+
+// —— uzupełnienie ——
+"Zebra stepowa|52|zebra burchella",
+"Gazela Thomsona|60",
+"Kobra egipska|66",
+"Żółw olbrzymi|70|żółw słoniowy",
+"Żyrafa siatkowana|70",
+"Ibis święty|74",
+"Koczkodan zielony|76"
+]});
