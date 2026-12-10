@@ -14,7 +14,7 @@ d:[
 "Birdperson|14|bird person;ptakoczlowiek",
 "Evil Morty|14",
 "Squanchy|16",
-"Mr. Poopybutthole|16|poopybutthole;mr poopybutthole",
+"Mr. Poopybutthole|16|poopybutthole;mr poopybutthole;kupkazpupka;pan kupkazpupka;mr kupkazpupka;pan kupkazpupki",
 "Snuffles|22|snowball",
 "Jessica|28",
 "Tammy|30|tammy gueterman",

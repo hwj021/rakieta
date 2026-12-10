@@ -123,5 +123,6 @@ d:[
 "Lush|64",
 "Esprit|64",
 "Tom Tailor|64",
-"Lindex|66"
+"Lindex|66",
+"Gama|44|sklep gama;gama sklep"
 ]});

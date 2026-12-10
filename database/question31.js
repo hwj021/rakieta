@@ -114,7 +114,7 @@ d:[
 "Elbrus|99",
 "Atlantic|100",
 "Pit Bull West Coast|101|pit bull",
-"True Religion|100|true religion",
+"True Religion|64|true religion;truereligion",
 "Moschino|102",
 "Only|103",
 "Wólczanka|104|wolczanka",
