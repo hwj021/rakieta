@@ -11,3 +11,8 @@ var AD_SLOT="";
 /* Konta + "Bez reklam" (patrz KONTA.md). Puste STRIPE_LINK = przycisk zakupu ukryty. */
 var STRIPE_LINK="";   // link płatności ze Stripe, np. "https://buy.stripe.com/xxxxxxxx"
 var NOADS_PRICE="2 $"; // cena wyświetlana na przycisku (cenę ustawiasz w Stripe)
+
+/* Rakiety: minimalny wynik, od którego 1. miejsce w rankingu dnia / tygodnia odblokowuje rakietę
+   (zabezpiecza przed zdobyciem jej grając sam na pusty ranking). */
+var RK_DAY_MIN=100;
+var RK_WEEK_MIN=150;
