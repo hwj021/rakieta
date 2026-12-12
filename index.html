@@ -315,6 +315,73 @@ body.urg:after{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;b
 @keyframes rkhue{to{filter:hue-rotate(360deg)}}
 #rocket[data-rk=rbw] svg,.rkc:not(.lock)[data-rk=rbw] .rkp svg,#rkpop[data-rk=rbw] .rkp svg{animation:rkhue 5s linear infinite}
 @media(prefers-reduced-motion:reduce){.rktw,.rkng,#rocket svg,.rkp svg{animation:none!important}}
+/* ===== UKŁAD 4.0 – większe odstępy, spójne marginesy, lepszy mobile ===== */
+#app{gap:18px}
+#app>*{flex-shrink:0;width:min(480px,100%)}
+#app>input{margin:0}
+.panel{padding:26px;border-radius:26px;display:flex;flex-direction:column;gap:16px}
+.panel>*{margin:0;flex-shrink:0}
+#nx{margin-top:0!important}
+.title{margin:1vh 0 4px}
+.tag{margin-bottom:0;padding:10px 20px}
+.ticket{margin:0;padding:16px 20px;gap:28px;border-radius:16px}
+.top{margin:0;gap:10px;flex-wrap:wrap}
+.pill{padding:7px 13px}
+.q{margin:0;line-height:1.32;padding:2px 0}
+.mut{line-height:1.55}
+.msg{min-height:0;line-height:1.5}
+.msg:empty{display:none}
+.bar{margin:2px 0}
+input{margin:0;padding:16px 18px;border-radius:16px;font-size:18px}
+button{padding:16px 22px;border-radius:16px;min-height:54px;letter-spacing:.01em}
+button.g{margin-top:0;font-size:16px}
+button.sm,button.g.sm{min-height:46px;padding:12px 16px;font-size:15px}
+.tabs{margin:0;gap:10px}.tabs button{min-height:44px;padding:10px;font-size:15px}
+.big{padding:6px 0 2px}
+.hint{margin:0;padding:15px 18px;border-radius:16px;line-height:1.55}
+.lbp{margin-top:0;padding:20px}
+.lr{padding:10px 14px;gap:10px;border-radius:11px}
+#lbBox{display:flex;flex-direction:column;gap:5px}
+.acc{margin-top:0;gap:12px}
+.upsell{margin:0;line-height:1.5}
+.adbox{margin:6px -26px 0!important}
+#auth .panel,#rkpop .panel{gap:14px}
+#hangar .panel{gap:16px}
+.rkg{margin:0;gap:14px}
+.rkc{padding:18px 12px 16px;border-radius:18px}
+.rkp{height:128px}
+.rkrow{margin:0}
+#hangar button,#rkpop button{margin-top:0}
+#hud{padding:10px 16px}
+#fact{padding:14px 16px;line-height:1.5}
+@media(max-width:760px){
+#app{padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(76px + env(safe-area-inset-bottom,0px));gap:16px}
+#app>*{width:min(520px,100%)}
+.title{font-size:clamp(52px,18vw,84px);margin:2vh 0 2px}
+.panel{padding:22px 20px;border-radius:24px;gap:14px}
+.ticket{width:100%;justify-content:space-between;gap:12px;padding:14px 18px}
+.top{font-size:12px;gap:8px}
+.q{font-size:23px}
+input{font-size:17px;padding:15px 16px}
+button{min-height:52px;font-size:16px;padding:14px 18px}
+button.sm,button.g.sm{min-height:44px}
+.big b{font-size:64px}
+.hint{padding:14px 16px;font-size:13.5px}
+.lbp{padding:18px}
+.adbox{margin:6px -20px 0!important}
+.al{grid-template-columns:1fr}
+#hud{top:calc(10px + env(safe-area-inset-top,0px));right:10px;padding:8px 13px;font-size:13px}
+#gcw{right:auto;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));white-space:nowrap;padding:7px 14px}
+#fact{bottom:calc(62px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100vw - 28px))}
+#hangar,#rkpop,#auth{padding:12px}
+#hangar .panel{max-height:calc(100dvh - 24px);padding:20px 16px}
+.rkg{grid-template-columns:repeat(2,1fr);gap:12px}
+.rkc{padding:14px 8px 12px}
+.rkp{height:108px}
+.rkc b{font-size:13px}
+#toast{font-size:13px}
+}
+@media(max-width:360px){.panel{padding:18px 14px}.q{font-size:21px}.rkg{gap:10px}}
 </style></head>
 <body>
 <div id="stage"><div id="world"></div><div class="lines"></div>
