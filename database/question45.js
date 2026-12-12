@@ -121,6 +121,6 @@ d:[
 "Arçelik|90|arcelik",
 
 // —— dodane z Discorda (grudzień 2026) ——
-"Attack Shark|82",
+"Attack Shark|82|attackshark",
 "Endorfy|75|viro plus;viro;silentiumpc;spc gear"
 ]});
