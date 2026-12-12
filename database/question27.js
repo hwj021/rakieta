@@ -41,5 +41,5 @@ d:[
 "Chorzów|48|chorzow",
 "Włocławek|48|wloclawek",
 "Ruda Śląska|52|ruda slaska",
-"Dąbrowa Górnicza|56|dabrowa gornicza"
+"Dąbrowa Górnicza|56|dabrowa gornicza;dąbrowa;dabrowa"
 ]});
