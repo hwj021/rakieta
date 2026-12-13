@@ -67,5 +67,19 @@ d:[
 "Cypr Północny|94|polnocny cypr",
 
 // —— uzupełnienie ——
+"Akrotiri i Dekelia|95|akrotiri dekelia",
+"Grenlandia|95|grenlandia",
+"Svalbard i Jan Mayen|98|svalbard;jan mayen",
+"Francja Metropolitana|98|metropolitan france",
+"Gwadelupa|99|gwadelupa",
+"Martynika|99|martynika",
+"Gujana Francuska|100|gujana francuska",
+"Reunion|100|reunion",
+"Majotta|100|majotta",
+"Saint-Pierre i Miquelon|100|saint-pierre miquelon",
+"Wallis i Futuna|100|wallis futuna",
+"Polinezja Francuska|100|polinezja francuska",
+"Nowa Kaledonia|100|nowa kaledonia",
+"Antarktyka|100|antarktyka"
 
 ]});

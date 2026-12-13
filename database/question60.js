@@ -1,6 +1,6 @@
-/* Pytanie: Wymień niemieckiego rapera (także undergroundowego)
+/* Pytanie 60: Wymień niemieckiego rapera (także undergroundowego)
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(30,{
+registerQuestion(60,{
 e:"🎤",
 q:"Wymień niemieckiego rapera",
 d:[
