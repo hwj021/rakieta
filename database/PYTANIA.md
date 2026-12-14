@@ -1,6 +1,6 @@
 # Lista pytań – RAKIETA ZERO
 
-Aktywne pytania w grze (91). Nr = numer pliku questionN.js (i ID w database.js), numeracja ciągła 1–91. Przy tych, które Ci nie pasują, dopisz uwagę w ostatniej kolumnie.
+Aktywne pytania w grze (78). Nr = numer pliku questionN.js (i ID w database.js), numeracja ciągła 1–78. Przy tych, które Ci nie pasują, dopisz uwagę w ostatniej kolumnie.
 
 | Nr | Pytanie | Odpowiedzi | Twoje uwagi |
 |---:|---|---:|---|
@@ -67,34 +67,21 @@ Aktywne pytania w grze (91). Nr = numer pliku questionN.js (i ID w database.js),
 | 61 | 📺 Wymień serię animowaną z lat 90. | 87 | |
 | 62 | 🎸 Wymień instrument muzyczny. | 166 | |
 | 63 | 🎬 Wymień gatunek filmowy. | 140 | |
-| 64 | 💡 Wymień znany wynalazek, który zmienił świat. | 161 | |
-| 65 | 🏛️ Wymień mitologiczną istotę lub boga. | 249 | |
-| 66 | 🌍 Wymień państwo w Afryce | 54 | |
-| 67 | 🌎 Wymień państwo w Ameryce (Północnej, Środkowej lub Południowej) | 35 | |
-| 68 | ⚡ Wymień postać z Harry'ego Pottera | 66 | |
-| 69 | 🍎 Wymień owoc lub warzywo. | 162 | |
-| 70 | 🎭 Wymień polskiego aktora lub aktorkę | 72 | |
-| 71 | 🎶 Wymień gatunek muzyczny | 77 | |
-| 72 | 📺 Wymień postać z Simpsonów | 47 | |
-| 73 | 🔴 Wymień Pokémona | 130 | |
-| 74 | 🏖️ Wymień nadmorską miejscowość w Polsce | 66 | |
-| 75 | 🔬 Wymień znanego naukowca. | 171 | |
-| 76 | 🧚 Wymień znaną postać z bajki/animowanego filmu. | 301 | |
-| 77 | 🗽 Wymień znane miejsce charakterystyczne (landmark) na świecie. | 123 | |
-| 78 | ⚔️ Wymień znaną bitwę historyczną. | 151 | |
-| 79 | 🎥 Wymień polskiego youtubera lub streamera | 92 | |
-| 80 | 🏛️ Wymień znany budynek, pomnik lub dzieło architektury | 93 | |
-| 81 | 🎬 Wymień znanego reżysera filmowego | 116 | |
-| 82 | 🎵 Wymień polskiego muzyka, piosenkara lub zespół | 77 | |
-| 83 | 🎨 Wymień znanego malarza, artystę lub twórcę sztuki | 120 | |
-| 84 | 📚 Wymień klasyczny utwór literatury (polski lub światowy) | 103 | |
-| 85 | 👑 Wymień znaną postac historyczną (polską lub światową) | 105 | |
-| 86 | ⚽ Wymień znanego sportowca (polskiego lub światowego) | 117 | |
-| 87 | 🌆 Wymień znane miasto na świecie | 104 | |
-| 88 | ⛰️ Wymień znaną górę lub szczyt górski | 125 | |
-| 89 | 🌊 Wymień znaną rzekę na świecie | 57 | |
-| 90 | 🏞️ Wymień znane jezioro na świecie | 46 | |
-| 91 | 🏝️ Wymień znaną wyspę na świecie | 78 | |
+| 64 | 🏛️ Wymień mitologiczną istotę lub boga. | 249 | |
+| 65 | 🌍 Wymień państwo w Afryce | 54 | |
+| 66 | 🌎 Wymień państwo w Ameryce (Północnej, Środkowej lub Południowej) | 35 | |
+| 67 | ⚡ Wymień postać z Harry'ego Pottera | 66 | |
+| 68 | 🍎 Wymień owoc lub warzywo. | 162 | |
+| 69 | 🎭 Wymień polskiego aktora lub aktorkę | 72 | |
+| 70 | 🎶 Wymień gatunek muzyczny | 77 | |
+| 71 | 📺 Wymień postać z Simpsonów | 47 | |
+| 72 | 🔴 Wymień Pokémona | 130 | |
+| 73 | 🏖️ Wymień nadmorską miejscowość w Polsce | 66 | |
+| 74 | 🎥 Wymień polskiego youtubera lub streamera | 45 | |
+| 75 | 🎵 Wymień polskiego muzyka, piosenkara lub zespół | 77 | |
+| 76 | 📚 Wymień klasyczny utwór literatury (polski lub światowy) | 103 | |
+| 77 | ⛏️ Wymień polskiego minecraftowego youtubera (OG) | 22 | |
+| 78 | 🇬🇧 Wymień miasto w Wielkiej Brytanii powyżej 100 tys. mieszkańców | 76 | |
 
 ## Nowe pytania (dopisz tutaj)
 
