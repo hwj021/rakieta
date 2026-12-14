@@ -85,7 +85,6 @@ d:[
 "Jacek|65|jacek",
 "Robert|68|robert",
 "Kamil B.|70|kamil b",
-"Patryk|72|patryk",
 "Wiktor|75|wiktor",
 "Bartosz|78|bartosz",
 "Szymon|80|szymon",

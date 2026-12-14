@@ -68,7 +68,6 @@ d:[
 "Leon Kossoff|42|kossoff;leon kossoff",
 "Michael Andrews|43|andrews;michal andrews",
 "Euan Uglow|44|uglow;ewan uglow",
-"Jenny Saville|37|saville",
 "Cecily Brown|45|brown;cecily brown",
 "Lisa Yuskavage|46|yuskavage;lisa yuskavage",
 "John Currin|47|currin;john currin",

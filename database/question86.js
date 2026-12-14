@@ -63,7 +63,6 @@ d:[
 "Petra|6|petra;jordania",
 "Chichen Itza|6|chichen itza;meksyk",
 "Christ the Redeemer|6|christ the redeemer;ryo de janeiro",
-"Machu Picchu|5|machu picchu;peru",
 "Angkor Wat|6|angkor wat;kambodża",
 "Borobudur|7|borobudur;indonezja",
 "Bagan|8|bagan;mjanma",

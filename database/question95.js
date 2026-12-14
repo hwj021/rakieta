@@ -13,7 +13,6 @@ d:[
 "Ridley Scott|6|ridley scott",
 "David Fincher|6|fincher",
 "Denis Villeneuve|7|villeneuve",
-"Christopher Nolan|3|nolan",
 "Stanley Kubrick|7|kubrick",
 "Alfred Hitchcock|8|hitchcock",
 "Francis Ford Coppola|8|coppola",
@@ -38,7 +37,6 @@ d:[
 "Taika Waititi|15|waititi",
 "Rian Johnson|16|rian johnson",
 "J.J. Abrams|12|abrams",
-"Rian Johnson|16|rian johnson",
 "Matt Reeves|17|reeves",
 "Robert Eggers|18|eggers",
 "Ari Aster|19|aster",
@@ -121,6 +119,5 @@ d:[
 "Camila Toker|96|toker",
 "María Victoria Menis|97|menis",
 "Celina Murga|98|murga",
-"Lucía Puenzo|99|puenzo",
-"Lucrecia Martel|71|martel"
+"Lucía Puenzo|99|puenzo"
 ]});

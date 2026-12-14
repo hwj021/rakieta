@@ -33,7 +33,6 @@ d:[
 "Władysław Stanisław Reymont|6|reymont",
 "Gabriela Zapolska|8|zapolska",
 "Stanisław Wyspiański|6|wyspiański;wyspianski",
-"Stefan Żeromski|7|zeromski",
 "Zofia Nałkowska|8|nałkowska;nalkowska",
 "Maria Dąbrowska|8|dąbrowska;dabrowska",
 "Jaroslav Hašek|9|hasek;hasek",
@@ -109,8 +108,5 @@ d:[
 "Rishi Sunak|10|sunak",
 "Giorgia Meloni|10|meloni",
 "Ursula von der Leyen|11|von der leyen",
-"Christine Lagarde|11|lagarde",
-"Joe Biden|8|biden",
-"Kamala Harris|10|harris",
-"Donald Trump|7|trump"
+"Christine Lagarde|11|lagarde"
 ]});
