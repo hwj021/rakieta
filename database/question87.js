@@ -1,6 +1,6 @@
-/* Pytanie 106: Wymień znane miasto na świecie
+/* Pytanie 87: Wymień znane miasto na świecie
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(106,{
+registerQuestion(87,{
 e:"🌆",
 q:"Wymień znane miasto na świecie",
 d:[

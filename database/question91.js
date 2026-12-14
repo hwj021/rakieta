@@ -1,6 +1,6 @@
-/* Pytanie 110: Wymień znaną wyspę na świecie
+/* Pytanie 91: Wymień znaną wyspę na świecie
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(110,{
+registerQuestion(91,{
 e:"🏝️",
 q:"Wymień znaną wyspę na świecie",
 d:[

@@ -1,6 +1,6 @@
-/* Pytanie 94: Wymień znany budynek lub architekturę
+/* Pytanie 80: Wymień znany budynek lub architekturę
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(94,{
+registerQuestion(80,{
 e:"🏛️",
 q:"Wymień znany budynek, pomnik lub dzieło architektury",
 d:[

@@ -1,6 +1,6 @@
 # Lista pytań – RAKIETA ZERO
 
-Aktywne pytania w grze (91). Nr = numer pliku questionN.js (i ID w database.js). Przy tych, które Ci nie pasują, dopisz uwagę w ostatniej kolumnie.
+Aktywne pytania w grze (91). Nr = numer pliku questionN.js (i ID w database.js), numeracja ciągła 1–91. Przy tych, które Ci nie pasują, dopisz uwagę w ostatniej kolumnie.
 
 | Nr | Pytanie | Odpowiedzi | Twoje uwagi |
 |---:|---|---:|---|
@@ -77,32 +77,27 @@ Aktywne pytania w grze (91). Nr = numer pliku questionN.js (i ID w database.js).
 | 71 | 🎶 Wymień gatunek muzyczny | 77 | |
 | 72 | 📺 Wymień postać z Simpsonów | 47 | |
 | 73 | 🔴 Wymień Pokémona | 130 | |
-| 76 | 🏖️ Wymień nadmorską miejscowość w Polsce | 66 | |
-| 81 | 🔬 Wymień znanego naukowca. | 171 | |
-| 85 | 🧚 Wymień znaną postać z bajki/animowanego filmu. | 301 | |
-| 86 | 🗽 Wymień znane miejsce charakterystyczne (landmark) na świecie. | 123 | |
-| 88 | ⚔️ Wymień znaną bitwę historyczną. | 151 | |
-| 92 | 🎥 Wymień polskiego youtubera lub streamera | 92 | |
-| 94 | 🏛️ Wymień znany budynek, pomnik lub dzieło architektury | 93 | |
-| 95 | 🎬 Wymień znanego reżysera filmowego | 116 | |
-| 96 | 🎵 Wymień polskiego muzyka, piosenkara lub zespół | 77 | |
-| 100 | 🎨 Wymień znanego malarza, artystę lub twórcę sztuki | 120 | |
-| 103 | 📚 Wymień klasyczny utwór literatury (polski lub światowy) | 103 | |
-| 104 | 👑 Wymień znaną postac historyczną (polską lub światową) | 105 | |
-| 105 | ⚽ Wymień znanego sportowca (polskiego lub światowego) | 117 | |
-| 106 | 🌆 Wymień znane miasto na świecie | 104 | |
-| 107 | ⛰️ Wymień znaną górę lub szczyt górski | 125 | |
-| 108 | 🌊 Wymień znaną rzekę na świecie | 57 | |
-| 109 | 🏞️ Wymień znane jezioro na świecie | 46 | |
-| 110 | 🏝️ Wymień znaną wyspę na świecie | 78 | |
+| 74 | 🏖️ Wymień nadmorską miejscowość w Polsce | 66 | |
+| 75 | 🔬 Wymień znanego naukowca. | 171 | |
+| 76 | 🧚 Wymień znaną postać z bajki/animowanego filmu. | 301 | |
+| 77 | 🗽 Wymień znane miejsce charakterystyczne (landmark) na świecie. | 123 | |
+| 78 | ⚔️ Wymień znaną bitwę historyczną. | 151 | |
+| 79 | 🎥 Wymień polskiego youtubera lub streamera | 92 | |
+| 80 | 🏛️ Wymień znany budynek, pomnik lub dzieło architektury | 93 | |
+| 81 | 🎬 Wymień znanego reżysera filmowego | 116 | |
+| 82 | 🎵 Wymień polskiego muzyka, piosenkara lub zespół | 77 | |
+| 83 | 🎨 Wymień znanego malarza, artystę lub twórcę sztuki | 120 | |
+| 84 | 📚 Wymień klasyczny utwór literatury (polski lub światowy) | 103 | |
+| 85 | 👑 Wymień znaną postac historyczną (polską lub światową) | 105 | |
+| 86 | ⚽ Wymień znanego sportowca (polskiego lub światowego) | 117 | |
+| 87 | 🌆 Wymień znane miasto na świecie | 104 | |
+| 88 | ⛰️ Wymień znaną górę lub szczyt górski | 125 | |
+| 89 | 🌊 Wymień znaną rzekę na świecie | 57 | |
+| 90 | 🏞️ Wymień znane jezioro na świecie | 46 | |
+| 91 | 🏝️ Wymień znaną wyspę na świecie | 78 | |
 
 ## Nowe pytania (dopisz tutaj)
 
 - 
 - 
 - 
-
-## Wyłączone / usunięte
-
-- 74 polski film, 75 gra planszowa/karciana, 77 dodatek do pizzy, 78 rzeka na świecie, 79 marka motocykla, 80 znana gra wideo (powtarzała się)
-- 82 kraj Europy, 83 pierwiastki, 84 gra karciana, 87 podróż/wyprawa, 89 oddział wojskowy, 90 nagroda/order, 91 gra 2023–24, 93 język programowania, 97 zwierzę domowe, 98 marka samochodu, 99 dyscyplina olimpijska, 101 planeta/księżyc, 102 laureat Nobla (duplikaty lub nudne)

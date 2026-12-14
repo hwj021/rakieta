@@ -1,6 +1,6 @@
-/* Pytanie 103: Wymień known classic book / utwór literatury
+/* Pytanie 84: Wymień known classic book / utwór literatury
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(103,{
+registerQuestion(84,{
 e:"📚",
 q:"Wymień klasyczny utwór literatury (polski lub światowy)",
 d:[

@@ -1,6 +1,6 @@
-/* Pytanie 100: Wymień znanego malarza lub artystę
+/* Pytanie 83: Wymień znanego malarza lub artystę
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(100,{
+registerQuestion(83,{
 e:"🎨",
 q:"Wymień znanego malarza, artystę lub twórcę sztuki",
 d:[

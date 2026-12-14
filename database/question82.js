@@ -1,6 +1,6 @@
-/* Pytanie 96: Wymień polskiego muzyka lub zespół
+/* Pytanie 82: Wymień polskiego muzyka lub zespół
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(96,{
+registerQuestion(82,{
 e:"🎵",
 q:"Wymień polskiego muzyka, piosenkara lub zespół",
 d:[

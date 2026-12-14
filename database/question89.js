@@ -1,6 +1,6 @@
-/* Pytanie 108: Wymień znaną rzekę na świecie
+/* Pytanie 89: Wymień znaną rzekę na świecie
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(108,{
+registerQuestion(89,{
 e:"🌊",
 q:"Wymień znaną rzekę na świecie",
 d:[

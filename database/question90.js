@@ -1,6 +1,6 @@
-/* Pytanie 109: Wymień znane jezioro na świecie
+/* Pytanie 90: Wymień znane jezioro na świecie
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(109,{
+registerQuestion(90,{
 e:"🏞️",
 q:"Wymień znane jezioro na świecie",
 d:[

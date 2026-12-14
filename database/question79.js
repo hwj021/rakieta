@@ -1,6 +1,6 @@
-/* Pytanie 92: Wymień polskiego youtubera lub streamera
+/* Pytanie 79: Wymień polskiego youtubera lub streamera
    Format odpowiedzi: "Nazwa|punkty|alias1;alias2" (im więcej punktów, tym rzadsza odpowiedź) */
-registerQuestion(92,{
+registerQuestion(79,{
 e:"🎥",
 q:"Wymień polskiego youtubera lub streamera",
 d:[
